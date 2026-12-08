@@ -2,7 +2,6 @@
 
 **A lightweight Windows utility that automatically closes selected applications to help free up system resources.**
 
-<img width="420" height="266" alt="Screenshot 2026-12-08 164006" src="https://github.com/user-attachments/assets/1aa900d0-5cc1-4c25-91f3-b3ea369dc731" />
 <img width="1983" height="793" alt="268f90bf-0e4e-4ee8-a37b-1262835cac32" src="https://github.com/user-attachments/assets/606f96d4-9af6-451e-8b74-18ad62ae90b7" />
 
 
@@ -22,7 +21,8 @@
 
 ### Cleanup Warning
 
-<img width="752" height="677" alt="Screenshot 2026-12-08 163514" src="https://github.com/user-attachments/assets/e8396816-ca0c-404d-89fd-d91e2aa756fc" />
+<img width="420" height="266" alt="Screenshot 2026-12-08 164006" src="https://github.com/user-attachments/assets/34095fe7-b64a-469f-8060-b491dc01eab0" />
+
 
 
 ### Settings
