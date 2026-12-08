@@ -1,6 +1,6 @@
 # AppCleaner
 
-**A lightweight Windows utility that automatically closes selected applications to help free up system resources.**
+**A lightweight open source Windows utility that automatically closes selected applications to help free up system resources.**
 
 <img width="1983" height="793" alt="268f90bf-0e4e-4ee8-a37b-1262835cac32" src="https://github.com/user-attachments/assets/606f96d4-9af6-451e-8b74-18ad62ae90b7" />
 
